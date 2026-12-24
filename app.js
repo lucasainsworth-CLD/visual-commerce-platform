@@ -84,7 +84,7 @@ const sampleAssets = {
     label: 'Lifestyle campaign image'
   },
   product: {
-    source: 'https://res.cloudinary.com/demohost/image/upload/hn7pclfnel8f3vfvxxse',
+    source: 'https://res.cloudinary.com/demohost/image/upload/v1798081922/hn7pclfnel8f3vfvxxse.png',
     publicId: 'hn7pclfnel8f3vfvxxse',
     label: 'Product image'
   },

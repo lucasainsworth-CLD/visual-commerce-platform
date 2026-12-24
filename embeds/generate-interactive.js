@@ -10,8 +10,8 @@ const examples = [
     kind: 'image', label: 'IMAGE GENERATION',
     title: 'Packshot into a lifestyle scene',
     copy: 'One catalogue packshot placed in a styled setting, with the leather, piping and hardware left untouched.',
-    result: img('v1793396018/x1d4q3f8tjpqna5vqbqj.png', 640),
-    source: img('forpdvkwjqjtcncb2mx2', 160)
+    result: img('v1798035980/zitu9ptyh33ixclwyyer.png', 640),
+    source: img('v1798035980/8376765_2_v97amg.jpg', 160)
   },
   {
     kind: 'image', label: 'IMAGE GENERATION',
@@ -34,8 +34,8 @@ const examples = [
     sampleSubject: 'product_shot',
     title: 'Still product, four seconds of motion',
     copy: 'A 720p clip generated from a single still - no studio, no camera crew, no edit suite.',
-    result: vid('v1793393250/image-to-video/i2v_f6d2daf3c46747aca2b2389916d72426.mp4'),
-    source: img('hn7pclfnel8f3vfvxxse', 160)
+    result: vid('v1798037324/image-to-video/i2v_643099c4b5ed4d4fa3bce1dae7b867fb.mp4'),
+    source: img('v1798081922/hn7pclfnel8f3vfvxxse.png', 160)
   }
 ];
 
